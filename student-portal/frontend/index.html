@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Service Portal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAVIGATION BAR (shared across all pages)
+  ═══════════════════════════════════════════════════════════ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span>📚</span>
+        Student Service Portal
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home"    data-page="home">Home</a></li>
+        <li><a href="#about"   data-page="about">About</a></li>
+        <li><a href="#services" data-page="services">Services</a></li>
+        <li><a href="#contact" data-page="contact">Contact</a></li>
+        <li><a href="#login"   data-page="login">Login</a></li>
+        <li><a href="#admin"   data-page="admin">Admin</a></li>
+      </ul>
+
+      <!-- Mobile hamburger menu -->
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════════
+       MAIN CONTENT — all 6 pages
+  ═══════════════════════════════════════════════════════════ -->
+  <main>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 1: HOME
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-home" class="page active">
+
+      <!-- Hero Banner -->
+      <div class="hero">
+        <div class="hero-inner">
+          <span class="badge">Welcome to the Portal</span>
+          <h1>Student <em>Service</em><br>Portal</h1>
+          <p>Your one-stop platform for all academic service requests, certificates, and ID card management. Fast, easy, and fully digital.</p>
+          <a href="#services" class="btn btn-accent" onclick="navigateTo('services')">Explore Services &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Welcome strip + feature cards -->
+      <div class="container">
+        <div class="welcome-strip">
+          👋 &nbsp;<strong>Welcome back, Chandana!</strong> &nbsp;You have access to all student services below.
+        </div>
+
+        <h2 class="section-title">Quick Access</h2>
+        <div class="divider"></div>
+        <p class="section-sub">Everything you need, available 24/7 from your dashboard.</p>
+
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-icon">🪪</div>
+            <h3>ID Card Request</h3>
+            <p>Apply for a new or replacement student identity card online without visiting the office.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📄</div>
+            <h3>Bonafide Certificate</h3>
+            <p>Request an official bonafide certificate for bank accounts, scholarships, or visa applications.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🏖️</div>
+            <h3>Leave Request</h3>
+            <p>Submit and track leave applications directly through the portal in seconds.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📬</div>
+            <h3>Contact Support</h3>
+            <p>Send queries directly to the admin team and receive responses promptly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 2: ABOUT
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-about" class="page">
+
+      <div class="hero" style="padding: 3.5rem 2rem 3rem;">
+        <div class="hero-inner">
+          <span class="badge">About the Portal</span>
+          <h1>What is the <em>Student</em><br>Service Portal?</h1>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Left: description -->
+          <div class="about-text">
+            <h2>Purpose of This Portal</h2>
+            <p>
+              The Student Service Portal is a centralized digital platform designed to simplify and streamline
+              all administrative tasks for students. Instead of standing in long queues or visiting multiple offices,
+              students can submit requests, obtain certificates, and communicate with staff — all from one place.
+            </p>
+            <p>
+              Built with efficiency in mind, the portal ensures that every request is recorded, tracked, and
+              processed without the need for paper forms or physical visits.
+            </p>
+            <p>
+              The system is designed for a small startup academic institution and leverages modern web technologies
+              to provide a fast, reliable, and mobile-friendly experience.
+            </p>
+          </div>
+
+          <!-- Right: how to use -->
+          <div>
+            <h2 class="about-text" style="font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--primary); margin-bottom: 1.25rem;">
+              How to Use the System
+            </h2>
+            <ul class="step-list">
+              <li>
+                <div class="step-num">1</div>
+                <div class="step-content">
+                  <strong>Browse Services</strong>
+                  <span>Visit the Services page to see all available student services offered by the institution.</span>
+                </div>
+              </li>
+              <li>
+                <div class="step-num">2</div>
+                <div class="step-content">
+                  <strong>Submit a Request</strong>
+                  <span>Go to the Contact Form page, fill in your details, and write your specific request in the message.</span>
+                </div>
+              </li>
+              <li>
+                <div class="step-num">3</div>
+                <div class="step-content">
+                  <strong>Data is Stored</strong>
+                  <span>Your submission is securely saved to our backend database instantly upon clicking Submit.</span>
+                </div>
+              </li>
+              <li>
+                <div class="step-num">4</div>
+                <div class="step-content">
+                  <strong>Admin Reviews</strong>
+                  <span>Admins log in and view all submissions in the Admin Panel to process each request.</span>
+                </div>
+              </li>
+              <li>
+                <div class="step-num">5</div>
+                <div class="step-content">
+                  <strong>Get Your Service</strong>
+                  <span>The admin team responds to your email or processes the request directly.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 3: SERVICES
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-services" class="page">
+
+      <div class="hero" style="padding: 3.5rem 2rem 3rem;">
+        <div class="hero-inner">
+          <span class="badge">Available Services</span>
+          <h1>Our <em>Student</em><br>Services</h1>
+          <p>Select from the services below. Tap "Request Service" to be taken to the contact form.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <h2 class="section-title">Service Catalogue</h2>
+        <div class="divider"></div>
+        <p class="section-sub">Currently offering 3 core services for enrolled students.</p>
+
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+          <!-- Service 1: ID Card -->
+          <div class="service-card">
+            <div class="service-icon">🪪</div>
+            <div class="service-info">
+              <h3>ID Card Request</h3>
+              <p>
+                Apply for a new student identity card or request a replacement if yours is lost, damaged, or expired.
+                Your ID card is required for library access, lab entry, and exam hall admission.
+                Processing time is typically 3–5 working days.
+              </p>
+              <button class="btn btn-primary" onclick="navigateTo('contact')">Request Service &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Service 2: Bonafide Certificate -->
+          <div class="service-card">
+            <div class="service-icon">📄</div>
+            <div class="service-info">
+              <h3>Bonafide Certificate</h3>
+              <p>
+                A bonafide certificate is an official letter confirming your enrollment status. Required for
+                opening a bank account, applying for scholarships, visa processing, and internship applications.
+                Mention the specific purpose in your request message.
+              </p>
+              <button class="btn btn-primary" onclick="navigateTo('contact')">Request Service &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Service 3: Leave Request -->
+          <div class="service-card">
+            <div class="service-icon">🏖️</div>
+            <div class="service-info">
+              <h3>Leave Request</h3>
+              <p>
+                Submit a formal leave request for medical, personal, or event-related absences.
+                Include your enrollment number, date range, and reason in the message field.
+                Approved leaves are reflected in your attendance record.
+              </p>
+              <button class="btn btn-primary" onclick="navigateTo('contact')">Request Service &rarr;</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 4: CONTACT FORM (POST)
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-contact" class="page">
+
+      <div class="hero" style="padding: 3.5rem 2rem 3rem;">
+        <div class="hero-inner">
+          <span class="badge">Contact & Requests</span>
+          <h1>Send Us a <em>Message</em></h1>
+          <p>Fill the form below to submit your service request. Data is sent to our backend and stored securely.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="form-card">
+          <h2 class="section-title">Contact Form</h2>
+          <div class="divider"></div>
+          <p class="section-sub" style="margin-bottom: 1.75rem;">All fields are required.</p>
+
+          <!-- Contact Form -->
+          <form id="contact-form" novalidate>
+
+            <!-- Name -->
+            <div class="form-group">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" name="name"
+                     placeholder="Enter your full name"
+                     value="Chandana" autocomplete="name" />
+              <p class="field-error" id="cf-name-err"></p>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" name="email"
+                     placeholder="Enter your email"
+                     value="chandana@gmail.com" autocomplete="email" />
+              <p class="field-error" id="cf-email-err"></p>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="cf-message">Message / Request</label>
+              <textarea id="cf-message" name="message"
+                        placeholder="Describe your service request or query here…"
+                        rows="5"></textarea>
+              <p class="field-error" id="cf-message-err"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.85rem;">
+              Submit Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 5: ADMIN (GET)
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-admin" class="page">
+
+      <div class="hero" style="padding: 3.5rem 2rem 3rem;">
+        <div class="hero-inner">
+          <span class="badge">Admin Panel</span>
+          <h1>Submission <em>Records</em></h1>
+          <p>All contact form submissions stored in the JSON database are displayed below in real time.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="table-meta">
+          <div>
+            <h2 class="section-title">All Submissions</h2>
+            <div class="divider"></div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <span class="count-badge" id="submission-count">Loading…</span>
+            <button class="btn btn-outline" id="refresh-btn">↻ Refresh</button>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>#ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th>Submitted At</th>
+              </tr>
+            </thead>
+            <tbody id="admin-tbody">
+              <tr>
+                <td colspan="5" class="no-data">
+                  <span>⏳</span>Loading…
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────────────────
+         PAGE 6: LOGIN
+    ──────────────────────────────────────────────────────── -->
+    <section id="page-login" class="page">
+      <div class="login-wrap">
+        <div class="login-card">
+
+          <div class="login-logo">🔐</div>
+          <h2>Admin Login</h2>
+          <p class="hint">Enter your credentials to access the Admin Panel.</p>
+
+          <!-- Error message box -->
+          <div id="login-error" class="login-error"></div>
+
+          <form id="login-form" novalidate>
+            <div class="form-group" style="text-align: left;">
+              <label for="login-user">Username</label>
+              <input type="text" id="login-user" name="username"
+                     placeholder="Enter username"
+                     autocomplete="username" />
+            </div>
+            <div class="form-group" style="text-align: left;">
+              <label for="login-pass">Password</label>
+              <input type="password" id="login-pass" name="password"
+                     placeholder="Enter password"
+                     autocomplete="current-password" />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.85rem; margin-top: 0.5rem;">
+              Sign In
+            </button>
+          </form>
+
+          <p style="margin-top: 1.25rem; font-size: 0.8rem; color: var(--text-muted);">
+            Demo credentials: <strong>admin</strong> / <strong>admin123</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ──────────────────────────────────────────── -->
+  <footer>
+    &copy; 2025 <strong>Student Service Portal</strong> &mdash; Built with Node.js + Express + Vanilla JS
+  </footer>
+
+  <!-- ─── Toast Notification ───────────────────────────────── -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <!-- ─── App Script ───────────────────────────────────────── -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
